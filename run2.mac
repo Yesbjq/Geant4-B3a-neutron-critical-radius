@@ -1,0 +1,12 @@
+/process/had/particle_hp/use_Wendt_fission_model true
+# Comparison run at 13 cm.
+/detector/targetRadius 13 cm
+/detector/maxGlobalTime 1000 ns
+/detector/maxNeutronCount 100000
+/run/initialize
+/gun/particle neutron
+/gun/energy 0.025 eV
+/gun/number 1
+/control/verbose 0
+/tracking/verbose 0
+/run/beamOn 1000

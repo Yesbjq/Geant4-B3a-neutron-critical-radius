@@ -1,0 +1,11 @@
+# Scan run based on run1.mac style, without Wendt model.
+/detector/targetRadius 11.5 cm
+/detector/maxGlobalTime 1000 ns
+/detector/maxNeutronCount 100000
+/run/initialize
+/gun/particle neutron
+/gun/energy 0.025 eV
+/gun/number 1
+/control/verbose 0
+/tracking/verbose 0
+/run/beamOn 1000000

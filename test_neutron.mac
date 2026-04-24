@@ -1,0 +1,11 @@
+/process/had/particle_hp/use_Wendt_fission_model true
+# Quick functional test for the neutron population-vs-time ntuple.
+/detector/targetRadius 10 cm
+/detector/maxGlobalTime 200 ns
+/detector/maxNeutronCount 1000
+/run/initialize
+/gun/particle neutron
+/gun/energy 0.025 eV
+/gun/number 1
+/control/verbose 0
+/run/beamOn 10
